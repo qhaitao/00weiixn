@@ -1,0 +1,25 @@
+{
+  "name": "wechat-writer",
+  "version": "0.1.0",
+  "description": "微信公众号 AI 写作系统",
+  "type": "module",
+  "scripts": {
+    "input": "bun engine/vendor/input-processor/scripts/main.ts",
+    "analyze": "bun engine/vendor/content-analyzer/scripts/main.ts",
+    "write": "bun engine/vendor/article-writer/scripts/main.ts",
+    "imagegen": "bun engine/vendor/image-gen/scripts/main.ts",
+    "html": "bun engine/vendor/markdown-to-html/scripts/main.ts",
+    "upload:cover": "bun engine/vendor/wechat-upload-cover/scripts/main.ts",
+    "upload:content": "bun engine/vendor/wechat-upload-content/scripts/main.ts",
+    "publish": "bun engine/vendor/post-to-wechat/scripts/main.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "marked": "^15.0.6",
+    "playwright": "^1.50.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.4",
+    "typescript": "^5.7.3"
+  }
+}

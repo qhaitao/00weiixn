@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun install 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/input-processor/scripts/main.ts --dir ../workspace/test --input \"AI多智能体协作\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/input-processor/scripts/main.ts --dir ../workspace/test --input \"https://www.youtube.com/watch?v=abc123\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/input-processor/scripts/main.ts --dir ../workspace/test --input \"https://example.com/article\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/content-analyzer/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/article-writer/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/image-gen/scripts/main.ts --dir ../workspace/test --dry-run 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/markdown-to-html/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/wechat-upload-cover/scripts/main.ts --dir ../workspace/test --dry-run 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn\" && python -c \"\nfrom PIL import Image\nimport os\nd = 'workspace/test/imgs'\nos.makedirs\\(d, exist_ok=True\\)\nImage.new\\('RGB', \\(2100, 900\\), \\(59,130,246\\)\\).save\\(f'{d}/cover.png'\\)\nImage.new\\('RGB', \\(1600, 900\\), \\(99,102,241\\)\\).save\\(f'{d}/01-illustration.png'\\)\nImage.new\\('RGB', \\(1600, 900\\), \\(139,92,246\\)\\).save\\(f'{d}/02-illustration.png'\\)\nImage.new\\('RGB', \\(1600, 900\\), \\(236,72,153\\)\\).save\\(f'{d}/03-illustration.png'\\)\nprint\\('done'\\)\n\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/wechat-upload-content/scripts/main.ts --dir ../workspace/test --dry-run 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/post-to-wechat/scripts/main.ts --dir ../workspace/test --dry-run 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun -e \"\nimport { getAccessToken } from './shared/wechat-api';\ntry {\n  const token = await getAccessToken\\(\\);\n  console.log\\('✅ access_token 获取成功'\\);\n  console.log\\('   长度:', token.length\\);\n  console.log\\('   前10位:', token.slice\\(0, 10\\) + '...'\\);\n} catch \\(e\\) {\n  console.error\\('❌ 失败:', e.message\\);\n}\n\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/wechat-upload-cover/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/wechat-upload-content/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/post-to-wechat/scripts/main.ts --dir ../workspace/test 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun vendor/image-gen/scripts/main.ts --dir ../workspace/test --verbose 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00weiixn/engine\" && bun -e \"\nimport { resolve, join } from 'path';\nconst profileBase = resolve\\('.gemini-profile/gemini-web'\\);\nconst cookiePath = join\\(profileBase, 'cookies.json'\\);\nconsole.log\\('cookiePath:', cookiePath\\);\nconst raw = JSON.parse\\(await Bun.file\\(cookiePath\\).text\\(\\)\\);\nconsole.log\\('keys:', Object.keys\\(raw.cookieMap ?? {}\\)\\);\n\" 2>&1)",
+      "Bash(cd \"D:/AI/antigravity/00微信写作/engine\" && GEMINI_WEB_COOKIE_PATH=\"D:/AI/antigravity/00weiixn/engine/.gemini-profile/gemini-web/cookies.json\" GEMINI_WEB_CHROME_PROFILE_DIR=\"D:/AI/antigravity/00weiixn/engine/.gemini-profile/gemini-web/chrome-profile\" bun vendor/danger-gemini-web/scripts/main.ts --login 2>&1)",
+      "Bash(cd:*)"
+    ]
+  }
+}
